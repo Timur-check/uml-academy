@@ -19,10 +19,10 @@ uml-academy/
 │       ├── chapters-4-6.js # главы 4–6: activity, sequence, state
 │       └── chapters-7-9.js # главы 7–9: структурные, взаимодействия, профи
 ├── scripts/
-│   ├── make-icon.cjs       # генератор фирменной иконки icon.ico
-│   └── make-shortcut.cjs   # создатель ярлыка на рабочем столе (Windows)
+│   ├── make-icon.cjs      
+│   └── make-shortcut.cjs  
 ├── assets/
-│   └── icon.ico            # иконка сайта/ярлыка (32×32)
+│   └── icon.ico           
 └── README.md
 ```
 
