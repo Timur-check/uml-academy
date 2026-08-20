@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UML Академия — курс UML с нуля до профи</title>
+  <meta name="description" content="Интерактивный курс по UML: 14 видов диаграмм с примерами, советами и тестами. Простыми словами — с нуля до профи.">
+  <meta name="theme-color" content="#070b14">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236d7cff'/%3E%3Crect x='14' y='12' width='36' height='40' rx='4' fill='none' stroke='white' stroke-width='3'/%3E%3Cline x1='14' y1='26' x2='50' y2='26' stroke='white' stroke-width='3'/%3E%3Cline x1='14' y1='38' x2='50' y2='38' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Фоновые эффекты -->
+  <div class="bg-fx" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <header class="topbar">
+    <button class="brand" id="brandBtn" type="button">
+      <span class="brand-logo" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="10" y="8" width="44" height="48" rx="5" fill="none"/><line x1="10" y1="22" x2="54" y2="22"/><line x1="10" y1="38" x2="54" y2="38"/></svg>
+      </span>
+      <span>UML&nbsp;Академия</span>
+    </button>
+    <div class="topbar-right">
+      <span class="chip" id="globalProgress" title="Общий прогресс курса">Прогресс 0%</span>
+    </div>
+  </header>
+
+  <main id="app">
+    <noscript>
+      <div style="max-width:640px;margin:80px auto;padding:24px;text-align:center;font-family:sans-serif">
+        Для работы интерактивного курса нужен включённый JavaScript.
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>UML Академия — пет-проект для изучения UML с нуля до профи.</p>
+    </div>
+  </footer>
+
+  <script src="js/icons.js"></script>
+  <script src="js/data/chapters-1-3.js"></script>
+  <script src="js/data/chapters-4-6.js"></script>
+  <script src="js/data/chapters-7-9.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
